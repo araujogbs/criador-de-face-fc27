@@ -588,7 +588,11 @@ async function abrir(arqs) {
   try {
     const l = [];
     for (const [i, b] of bmps.entries()) {
-      estado(bmps.length > 1 ? `Medindo a foto ${i + 1} de ${bmps.length}…` : 'Medindo o rosto…');
+      estado(
+        bmps.length > 1
+          ? `Medindo a foto ${i + 1} de ${bmps.length}…`
+          : 'Medindo o rosto… Na primeira vez pode demorar um pouco.',
+      );
       l.push(await (fila = fila.catch(() => {}).then(async () => Receita.gerar(await Medir.enquadrar(b)))));
       if (minha !== vez) return;
     }

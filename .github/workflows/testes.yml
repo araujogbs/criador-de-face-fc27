@@ -1,4 +1,4 @@
-name: Testes
+name: Testes e site
 on:
   push:
     branches: [main]
@@ -14,3 +14,23 @@ jobs:
         with:
           node-version: 22
       - run: npm test
+
+  publicar:
+    needs: testes
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.site.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: app
+      - id: site
+        uses: actions/deploy-pages@v4

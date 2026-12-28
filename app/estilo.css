@@ -348,6 +348,21 @@ dialog::backdrop {
     grid-column: 2;
   }
 }
+footer {
+  max-width: 1320px;
+  margin: auto;
+  padding: 0 32px 32px;
+  color: var(--fraca);
+  font-size: 14px;
+}
+footer a {
+  color: var(--verde);
+}
+@media (max-width: 900px) {
+  footer {
+    padding: 0 16px 24px;
+  }
+}
 .oculto {
   position: absolute;
   opacity: 0;
