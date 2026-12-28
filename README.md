@@ -2,7 +2,9 @@
 
 App que **mede o rosto de uma foto e diz o que marcar no criador de personagem do EA SPORTS FC 27**: rosto inicial, peças, cor de pele, corte, barba e quanto mexer em cada slider, na ordem das telas do jogo.
 
-Roda inteiro no navegador. A foto não sai do computador, não há IA generativa e, com o projeto baixado, funciona sem internet.
+Roda inteiro no navegador. A foto não sai do aparelho, não há IA generativa e, com o projeto baixado, funciona sem internet.
+
+**[Abrir o app](https://araujogbs.github.io/criador-de-face-fc27/)**
 
 ![Receita gerada a partir de um rosto](docs/receita.jpg)
 
@@ -14,7 +16,7 @@ Roda inteiro no navegador. A foto não sai do computador, não há IA generativa
 
 ## Como usar
 
-Precisa do [Node.js](https://nodejs.org) 22 ou mais novo. Não há dependências para instalar.
+Pelo site, é só [abrir o app](https://araujogbs.github.io/criador-de-face-fc27/). Para rodar no seu computador, precisa do [Node.js](https://nodejs.org) 22 ou mais novo. Não há dependências para instalar.
 
 - **Windows:** dê dois cliques em `Iniciar.bat`.
 - **Qualquer sistema:** rode `npm start` e abra <http://localhost:5227>.
@@ -53,7 +55,7 @@ docs/              catálogo do criador e imagens
 testes/            testes automáticos
 ```
 
-Rode os testes com `npm test`. Eles também rodam no GitHub a cada envio.
+Rode os testes com `npm test`. A cada envio para a `main`, o GitHub roda os testes e, se passarem, publica o site.
 
 ## Créditos
 
