@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Criador de Face FC 27</title>
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Criador de Face <span>FC 27</span></h1>
+      <p>Envie uma foto e receba o que marcar no criador do jogo, na ordem das telas.</p>
+    </header>
+    <main>
+      <section id="entrada">
+        <label id="solta" for="arquivo">
+          <canvas id="foto" hidden></canvas>
+          <span id="convite"><b>Escolher fotos</b>ou arraste aqui, ou cole com Ctrl+V</span>
+        </label>
+        <input type="file" id="arquivo" accept="image/*" multiple />
+        <p id="estado" role="status"></p>
+        <ul id="avisos"></ul>
+        <div id="dicas">
+          <h2>Foto que funciona melhor</h2>
+          <ul>
+            <li>De frente, câmera na altura dos olhos</li>
+            <li>De longe com zoom: selfie de perto aumenta o nariz</li>
+            <li>Rosto sério e boca fechada</li>
+            <li>Luz clara e igual dos dois lados</li>
+            <li>Sem óculos, boné ou cabelo tampando o rosto</li>
+          </ul>
+          <p>Pode escolher 2 ou 3 fotos da mesma pessoa: o app tira a média do formato do rosto.</p>
+          <p>As fotos não saem do seu computador.</p>
+        </div>
+        <button id="copiar" hidden>Copiar receita em texto</button>
+      </section>
+      <section id="receita" aria-live="polite"></section>
+    </main>
+    <dialog id="ampliar"><button aria-label="Fechar">Fechar</button><img alt="" /></dialog>
+    <script src="lib/mesh/face_mesh.js"></script>
+    <script src="lib/seg/selfie_segmentation.js"></script>
+    <script src="medir.js"></script>
+    <script src="comparar.js"></script>
+    <script src="aparencia.js"></script>
+    <script src="receita.js"></script>
+    <script src="tela.js"></script>
+  </body>
+</html>

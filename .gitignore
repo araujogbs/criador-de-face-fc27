@@ -1,0 +1,9 @@
+node_modules/
+.claude/
+.env*
+*.log
+
+# Personagens montados a partir de fotos de pessoas: ficam só neste computador
+PERSONAGENS.md
+personagem*.jpg
+personagem*.png
